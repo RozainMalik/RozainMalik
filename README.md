@@ -2,7 +2,7 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width=100%>
 </div>
 
-## Salam! I'm Rozain! 👋
+## Salam, I'm Rozain! 👋
 
 Software developer and AI researcher building real-world systems.
 Working across the stack, experimenting with models, and figuring things out as I go.
