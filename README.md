@@ -33,7 +33,7 @@ Trying to make things work, end to end!
 ---
 <div align="center">
 
-<i>kyah wanaiy, kadaan doha doha!</i>
+<i>~kadaan doha doha!</i>
 
 </div>
 <!--
