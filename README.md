@@ -5,8 +5,18 @@
 ## Salam, I'm Rozain! 👋
 
 Software developer and AI researcher building real-world systems.
-Working across the stack, experimenting with models, and figuring things out as I go.
+Working across the stack, experimenting with models, and turning ideas into working solutions.
 Trying to make things work, end to end! 
+
+---
+### What I'm Building ⚡
+
+> Turning ideas into systems, one experiment at a time.
+
+- 🤖 Teaching machines to understand information
+- 🧠 Exploring models that see, reason, and interact
+- 🌐 Building applications from frontend to backend
+- ⚙️ Making systems reliable enough to run in the real world
 
 ---
 ### **Tech Stack:**  
@@ -17,19 +27,14 @@ Trying to make things work, end to end!
 
 ### **Connect with Me**
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rozain-shakeel-a19b63295/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rozainmalik04@gamil.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rozainmalik04@gmail.com)
 
+
+---
+<div align="center">
+
+<i>kyah wanaiy, kadaan doha doha!</i>
+
+</div>
 <!--
-**RozainMalik/RozainMalik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**RozainMalik/RozainMalik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. -->
