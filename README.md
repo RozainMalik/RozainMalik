@@ -25,6 +25,18 @@ Trying to make things work, end to end!
 <!-- ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) -->
 ---
 
+### **Contributions**
+
+![3D Contribution Graph](./profile-3d-contrib/profile-night-view.svg)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./dist/github-snake.svg" />
+  <img alt="Contribution snake" src="./dist/github-snake.svg" />
+</picture>
+
+---
+
 ### **Connect with Me**
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rozain-shakeel-a19b63295/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rozainmalik04@gmail.com)
