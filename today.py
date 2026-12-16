@@ -223,6 +223,9 @@ def stars_counter(data):
     total_stars = 0
 
     for node in data:
+        # Repos the token can't see come back as null: skip them
+        if not node or not node.get("node"):
+            continue
         total_stars += node["node"]["stargazers"]["totalCount"]
 
     return total_stars
@@ -368,6 +371,9 @@ def loc_counter_one_repo(
 
     for node in history["edges"]:
 
+        if not node or not node.get("node"):
+            continue
+
         commit = node["node"]
 
         author = commit.get("author")
@@ -496,7 +502,8 @@ def loc_query(
 
     repositories = request.json()["data"]["user"]["repositories"]
 
-    edges += repositories["edges"]
+    # Repos the token can't see come back as null: skip them
+    edges += [e for e in repositories["edges"] if e and e.get("node")]
 
     if repositories["pageInfo"]["hasNextPage"]:
 
