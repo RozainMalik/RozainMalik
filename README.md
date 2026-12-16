@@ -1,5 +1,3 @@
-![](./dark_mode.svg)
-
 ![](./profile-3d-contrib/profile-violet-night.svg)
 
 <picture>
