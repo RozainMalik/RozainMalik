@@ -1,11 +1,20 @@
 {
   "type": "normal",
   "fileName": "profile-violet-night.svg",
-  "backgroundColor": "#11111b",
-  "foregroundColor": "#cdd6f4",
-  "strongColor": "#cba6f7",
-  "weakColor": "#585b70",
-  "radarColor": "#94e2d5",
+  "backgroundColor": "#ffffff",
+  "foregroundColor": "#1f2328",
+  "strongColor": "#8250df",
+  "weakColor": "#8c959f",
+  "radarColor": "#bf3989",
   "growingAnimation": true,
-  "contribColors": ["#1e1e2e", "#45307a", "#7048b8", "#a37ce8", "#cba6f7"]
+  "contribColors": ["#eff2f5", "#e4d4fd", "#c297ff", "#8250df", "#512a97"],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#e6edf3",
+    "strongColor": "#d2a8ff",
+    "weakColor": "#7d8590",
+    "radarColor": "#f778ba",
+    "contribColors": ["#161b22", "#3c1f7a", "#6e40c9", "#a371f7", "#e2c5ff"]
+  }
 }
