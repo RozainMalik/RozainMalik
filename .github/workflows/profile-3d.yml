@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     name: generate-github-profile-3d-contrib
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           # Add a personal access token as secret ACCESS_TOKEN to include private contributions.
@@ -25,6 +25,6 @@ jobs:
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add -A .
-          if git commit -m "generate 3D contribution graph"; then
+          if git commit -m "generated"; then
             git pull --rebase && git push
           fi
