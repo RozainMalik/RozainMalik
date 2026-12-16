@@ -1,0 +1,36 @@
+name: Profile Card
+
+on:
+  schedule:
+    - cron: "0 4 * * *" # daily
+  workflow_dispatch:
+  push:
+    paths:
+      - today.py
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests python-dateutil
+      - name: Update card
+        env:
+          # Add a personal access token as secret ACCESS_TOKEN to count private repos too.
+          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN || secrets.GITHUB_TOKEN }}
+          USER_NAME: ${{ github.repository_owner }}
+        run: python today.py
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add dark_mode.svg light_mode.svg
+          if git commit -m "update profile card"; then
+            git pull --rebase && git push
+          fi

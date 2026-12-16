@@ -16,15 +16,15 @@ jobs:
       - uses: actions/checkout@v4
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
-          # Use a personal access token (secret MY_PAT) to include private contributions;
-          # falls back to the default token (public contributions only).
-          GITHUB_TOKEN: ${{ secrets.MY_PAT || secrets.GITHUB_TOKEN }}
+          # Add a personal access token as secret ACCESS_TOKEN to include private contributions.
+          GITHUB_TOKEN: ${{ secrets.ACCESS_TOKEN || secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-settings.json
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add -A .
           if git commit -m "generate 3D contribution graph"; then
-            git push
+            git pull --rebase && git push
           fi
